@@ -4,13 +4,11 @@ LyricTimer is an offline Android tool for timing lyrics. Import an audio file an
 
 No ads, no account, no network connection.
 
-<img width="1260" height="2683" alt="Screenshot_2026_1220_215047" src="https://github.com/user-attachments/assets/bfe50929-ff5c-4209-8add-d1a7b1cbd1fc" />
-
 [中文](README.md)
 
 ## Download and install
 
-- Download the [latest APK](https://github.com/ashllh/LyricTimer/raw/main/dist/LyricTimer-26.4-release.apk) from GitHub and install it.
+- Go to[Releases](https://github.com/ashllh/LyricTimer/releases)downlaod and install the latest APK.
 - Requires Android 7.0 or newer.
 - Current version: **26.4**.
 - If the launcher icon does not update after installing over an older version, uninstall it and install again.
