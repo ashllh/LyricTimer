@@ -8,7 +8,7 @@ No ads, no account, no network connection.
 
 ## Download and install
 
-- Go to[Releases](https://github.com/ashllh/LyricTimer/releases)downlaod and install the latest APK.
+- Go to [Releases](https://github.com/ashllh/LyricTimer/releases) to downlaod and install the latest APK.
 - Requires Android 7.0 or newer.
 - Current version: **26.4**.
 - If the launcher icon does not update after installing over an older version, uninstall it and install again.
