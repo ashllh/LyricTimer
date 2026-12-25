@@ -10,7 +10,7 @@ No ads, no account, no network connection.
 
 ## Download and install
 
-- Open the GitHub [Releases](https://github.com/ashllh/LyricTimer/releases) page and download the latest APK.
+- Download the [latest APK](https://github.com/ashllh/LyricTimer/raw/main/dist/LyricTimer-26.4-release.apk) from GitHub and install it.
 - Requires Android 7.0 or newer.
 - Current version: **26.4**.
 - If the launcher icon does not update after installing over an older version, uninstall it and install again.

@@ -10,7 +10,7 @@ LyricTimer 是一个在 Android 手机上给歌词打时间轴的离线小工具
 
 ## 下载安装
 
-- 打开 GitHub 的 [Releases](https://github.com/ashllh/LyricTimer/releases) 页面，下载最新版 APK 安装。
+- 打开 GitHub 的 [最新版 APK](https://github.com/ashllh/LyricTimer/raw/main/dist/LyricTimer-26.4-release.apk) 下载并安装。
 - 需要 Android 7.0 或更高版本。
 - 当前版本：**26.4**。
 - 如果覆盖安装后桌面图标没有更新，卸载后再装一次即可。
