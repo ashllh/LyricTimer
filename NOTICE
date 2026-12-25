@@ -1,0 +1,81 @@
+LyricTimer
+Copyright 2026 LyricTimer contributors
+
+LyricTimer's own source code and application binaries are proprietary.
+All rights reserved. No permission is granted to copy, modify, distribute,
+sublicense, or create derivative works from LyricTimer's own code without the
+prior written permission of the copyright owner. See LICENSE.
+
+Third-party components remain under their respective licenses. The Apache
+License 2.0 text for Apache-licensed components is in licenses/Apache-2.0.txt;
+other third-party license texts and notices are listed below and in licenses/.
+
+===============================================================================
+THIRD-PARTY COMPONENTS
+===============================================================================
+
+This list covers direct dependencies and the notable transitive components used
+by the application. The Gradle version catalog (gradle/libs.versions.toml) is the
+authoritative list of resolved versions; third-party licenses remain with their
+respective copyright holders.
+
+1. SaltUI 3.1.0
+   Author: Moriafly / SaltUI contributors
+   License: Apache License 2.0
+   https://github.com/Moriafly/SaltUI
+   Transitive UI support includes Haze (Apache-2.0), AndroidHiddenApiBypass
+   (Apache-2.0) and other Compose Multiplatform dependencies. SaltUI is used
+   unmodified through Maven Central (io.github.moriafly:salt-ui-android:3.1.0).
+
+2. Jetpack Compose / AndroidX (Compose UI, Foundation, Activity, Lifecycle,
+   Core, Annotation and related artifacts)
+   License: Apache License 2.0
+   https://developer.android.com/jetpack/androidx
+   includeGroup shipped artifacts resolved from the pinned Compose BOM
+   2026.11.01 (Compose UI/Foundation 1.13.0, Material3 1.5.0 as a transitive
+   dependency; the app does not use Material 3 components directly).
+
+3. AndroidX Media3 / ExoPlayer 1.11.1, including the built-in Sonic
+   time-stretching implementation.
+   License: Apache License 2.0
+   https://github.com/androidx/media
+
+4. Kotlin standard library, Kotlin Gradle plugin and Compose compiler plugin;
+   kotlinx-coroutines 1.10.2; kotlinx-serialization-json 1.13.0.
+   License: Apache License 2.0
+   https://github.com/JetBrains/kotlin
+   https://github.com/Kotlin/kotlinx.coroutines
+   https://github.com/Kotlin/kotlinx.serialization
+
+5. JUnit 4.13.2 (test only)
+   License: Eclipse Public License 1.0
+   https://github.com/junit-team/junit4
+
+6. mp3agic 0.9.1 (com.mpatric:mp3agic:0.9.1)
+   Copyright (c) 2006-2017 Michael Patricios
+   License: MIT — full text in licenses/mp3agic-LICENSE.txt
+   https://github.com/mpatric/mp3agic
+   Used for MP3 ID3v2 embedded lyrics (ID3v2.getLyrics()).
+
+7. Lyrico
+   Author: Replica0110 and Lyrico contributors
+   License: Apache License 2.0
+   https://github.com/Replica0110/Lyrico
+   The lyrics/document model shape and format-handling ideas in the lyrics
+   module are adapted from Lyrico. The implementation in this repository is a
+   compact, dependency-free adaptation written for LyricTimer; it does not
+   include Lyrico's plugin runtime, TagLib writer or the full document model.
+   No Lyrico source file is imported unchanged.
+
+8. androidx.documentfile 1.1.0 (androidx.documentfile:documentfile)
+    Copyright The Android Open Source Project
+    License: Apache License 2.0
+    https://developer.android.com/jetpack/androidx/releases/documentfile
+    Used only for SAF tree traversal via DocumentFile.fromTreeUri()/listFiles().
+    The media-library flow (permission branch + persisted tree URI + DocumentFile
+    traversal) is inspired by Lyrico's SAF folder authorization approach; no
+    lyrico-audiotag / TagLib / FFmpeg source is copied into this repository.
+
+===============================================================================
+This NOTICE is not itself a license. The applicable license text controls each
+component. If this file and a license text differ, the license text prevails.

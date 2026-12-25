@@ -1,0 +1,140 @@
+# LyricTimer
+
+LyricTimer is an offline Android tool for timing lyrics. Import an audio file and its lyrics, tap along with the music in line or word mode, then export LRC/ELRC or write the lyrics directly into the audio file.
+
+No ads, no account, no network connection.
+
+<img width="1260" height="2683" alt="Screenshot_2026_1220_215047" src="https://github.com/user-attachments/assets/bfe50929-ff5c-4209-8add-d1a7b1cbd1fc" />
+
+[中文](README.md)
+
+## Download and install
+
+- Open the GitHub [Releases](https://github.com/ashllh/LyricTimer/releases) page and download the latest APK.
+- Requires Android 7.0 or newer.
+- Current version: **26.4**.
+- If the launcher icon does not update after installing over an older version, uninstall it and install again.
+
+## Quick start
+
+1. Open the app and tap the music icon at the top left to open the **audio list**, or tap “导入音频” (Import audio) to choose an audio file.
+2. Tap “导入歌词” (Import lyrics) to import LRC, ELRC, TTML or plain text, or tap “编辑歌词” (Edit lyrics) to paste lyrics directly. Embedded lyrics in many audio files are detected automatically.
+3. Switch between **Line** and **Word** mode with the button in the top center.
+4. Play the music and tap the arrow button at the bottom to set a time. Keyboard/pedal shortcuts can be configured in **More → Playback → Key mapping**.
+5. Use Undo/Redo whenever needed. Tap the save icon at the top right to save the project; a highlighted save icon means there are unsaved changes.
+6. Tap “导出歌词” (Export lyrics) to export the result, or “嵌入歌词” (Embed lyrics) to write it into the audio file.
+
+## Line and word modes
+
+Lyrics with word-level timestamps (including embedded lyrics or a same-name lyric file) switch to word mode automatically. If the current lyrics already contain word timestamps, switching to line mode shows a warning first and only proceeds after confirmation.
+
+### Line mode
+
+Each line has one start time. Tap the arrow once to record the current line's start at the playback position and advance to the next line. To change a line, select it first and then time it again.
+
+### Word mode
+
+Every character or word has its own time. A normal unit records its start time with a tap and advances to the next unit. For the last unit of a line, press and release to record both its start and end time.
+
+Untimed units show `--:--.---`; after timing they show `mm:ss.xxx`. In word mode, a `﹤` hint appears after the last unit of each workspace line to mark the end of that line. It is only a UI hint and is never written into the lyrics or exported file.
+
+Word-level export looks like:
+
+```text
+[00:01.000]你[00:01.200]好[00:01.600]
+```
+
+### Lines with the same timestamp
+
+Lines whose first unit has the same start time belong to the same group, whether or not they are adjacent:
+
+- Only the first line in the group is shown; the other lines are hidden.
+- In line mode, timing updates every line in the group together.
+- In word mode, only the **first unit** of the first line is synchronised with the other lines; other units are unchanged.
+- To show all hidden lines, open **More → Lyrics** and enable “显示相同时间轴行” (Show same-timestamp lines).
+
+## Fine-tuning, offset and playback
+
+- Swipe left or right on a lyric line or unit to fine-tune it: every accumulated 24dp adjusts it by 10ms, and one swipe counts as one undoable step.
+- The **整体偏移** (Global offset) button in the upper file-action bar can shift all times earlier or later, for example `100` or `-50` milliseconds. Quick values `-100`, `-10`, `+10`, `+100` are also available.
+- The `− / +` buttons in the time bar change playback speed by 0.1× per tap, from 0.5× to 1.5×.
+- Tap or drag the progress bar at the bottom to seek.
+- The bottom controls also provide Undo, Redo, seek back 3 seconds, Tap and Play/Pause.
+
+## Importing, exporting and embedding lyrics
+
+### Import
+
+- Supported: LRC, ELRC (both `<mm:ss.xxx>` and `[mm:ss.xxx]` word-level forms), TTML and plain text.
+- Existing timestamps are recognised as line-level or word-level lyrics. Plain text imports without timestamps and needs to be timed manually.
+- Import can automatically remove lines that contain only timestamps or are blank. This is enabled by default; disable it in **More → Lyrics → 导入时清除无歌词行** (Remove untimed/empty lines on import).
+
+### Export
+
+- Tap “导出歌词” (Export lyrics) to export `.lrc` (line mode) or `.elrc` (word mode).
+- Word-level exports wrap both line and word timestamps in square brackets.
+
+### Embedding lyrics: “Modify” and “Save as”
+
+Open **More → Lyrics → 嵌入歌词方式** (Embedding method):
+
+- **Modify** (default): writes the lyrics back into the current audio file.
+  - Supports MP3, FLAC, WAV and M4A/M4B. Write permission is required for the file and its folder.
+  - Folders added by older app versions with read-only access must be added or authorised again in **More → Audio folders**.
+- **Save as**: saves a new audio file with lyrics at a chosen location; the original audio is unchanged.
+- Back up important files before using Modify. Ogg, Opus and some other formats can read existing embedded lyrics but cannot be written back; playback still works.
+
+## Audio list
+
+- Tap the music icon at the top left to open the audio list; add music folders that you have authorised the app to access.
+- LyricTimer does not scan the whole phone; it only reads folders you add and authorise.
+- The top-right buttons provide Search, Sort, Rescan and Folder management. Search matches title, artist and album case-insensitively; tap Search again to close the search box.
+- Sort by title, artist, album, duration, modified time or added time; your selected sort is remembered.
+- In **More → Audio folders**, hide or remove music folders. Songs in hidden folders no longer appear in the audio list.
+- Reopening a song that was saved before restores its last saved project and timeline; embedded lyrics or a same-name lyric file may also be detected automatically.
+
+## More settings
+
+- **Audio folders**: manage music folders.
+- **Appearance**: light/dark mode (Follow system / Light / Dark) and material style (Solid / Standard Glass / Blurry).
+- **Lyrics**: embedding method, show same-timestamp lines, remove untimed/empty lines on import.
+- **Tap history**: choose seek behaviour after Undo/Redo.
+- **Playback**: key mapping.
+- **Timeline** and **Projects**: related actions.
+
+## Troubleshooting
+
+**Does it save automatically?**
+
+No. A project is created or updated only when you tap the save icon in the home top bar. Switching tracks, creating a project, leaving the page or closing the app does not save automatically. If the save icon is highlighted, remember to save first.
+
+**Some repeated lines are missing after opening lyrics.**
+
+They may be lines with the same timestamp that were collapsed automatically. Open **More → Lyrics** and enable “显示相同时间轴行” to show them all.
+
+**Some lines disappeared after import.**
+
+Check **More → Lyrics → 导入时清除无歌词行**. Turn it off and import again to keep lines with only timestamps or blank lines.
+
+**“Modify” says there is no write permission.**
+
+Make sure the audio is MP3, FLAC, WAV or M4A/M4B and that read/write access is allowed when selecting the file. Alternatively use **Save as**. Folders opened from the audio list that only have read access must be added again.
+
+**No glass effect after switching material?**
+
+Open **More → Appearance → Material style** and choose **Solid**, **Standard Glass** or **Blurry**. Material affects button frames, the time row, progress bar and dialogs; the page background remains a solid colour. The actual glass appearance also depends on the Android version and graphics capabilities.
+
+## Privacy and permissions
+
+- Fully offline: no ads, account or analytics, and no network permission is requested.
+- Only audio/lyric files chosen in the system file picker and music folders you explicitly authorise are accessed.
+- The whole phone is not scanned and the system-wide music library is not queried.
+- Modifying or saving lyrics only touches the file you selected.
+
+## Known limitations
+
+- Lyrics can be written to MP3, FLAC, WAV and M4A/M4B. Ogg/Opus and some other formats can read embedded lyrics but cannot be written back. A few players may not recognise WAV `id3 ` lyric chunks or M4A `©lyr` items, but LyricTimer can read them back.
+- Modify does not make an automatic backup; back up important files yourself first.
+- Projects do not autosave. Tap the home save button before switching audio, creating a project or closing the app.
+- In word mode the last unit's end time requires press-and-hold then release, which can be less convenient with one hand.
+- File picker, floating window and audio decoder behaviour can vary between phone manufacturers.

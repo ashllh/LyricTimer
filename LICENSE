@@ -1,0 +1,11 @@
+LyricTimer Proprietary License
+
+Copyright (c) 2026 LyricTimer contributors. All rights reserved.
+
+This software, including its source code and application binaries, is proprietary and confidential. No part of LyricTimer's own software may be copied, modified, distributed, published, sublicensed, or used to create derivative works without the prior written permission of the copyright owner.
+
+This proprietary license applies to current and future versions of LyricTimer. Copies and revisions that were previously published under the Apache License 2.0 remain governed by the license under which they were published.
+
+Third-party components remain under their respective licenses. See NOTICE and the licenses/ directory. Those third-party licenses do not grant rights to LyricTimer's own software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
