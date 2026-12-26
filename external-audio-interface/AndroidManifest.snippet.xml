@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-License-Identifier: Apache-2.0
+  Copyright 2026 LyricTimer contributors
+
+  Receiver-side Manifest entries used by LyricTimer (com.lyrictimer.app).
+  MainActivity is also the launcher activity; these are the additional filters.
+-->
+<activity
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:name=".MainActivity"
+    android:exported="true"
+    android:launchMode="singleTop">
+
+    <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <category android:name="android.intent.category.BROWSABLE" />
+        <data android:mimeType="audio/*" />
+        <data android:scheme="content" />
+        <data android:scheme="file" />
+    </intent-filter>
+
+    <intent-filter>
+        <action android:name="android.intent.action.SEND" />
+        <category android:name="android.intent.category.DEFAULT" />
+        <data android:mimeType="audio/*" />
+    </intent-filter>
+
+</activity>

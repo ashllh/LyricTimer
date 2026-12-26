@@ -9,6 +9,7 @@ No ads, no account, no network connection.
 ## Recent updates
 
 - Version **26.5**: transitions between More and Projects, Timeline check, Key mapping and Media library now use directional slide animations as well; versionCode is 14.
+- The receiver-side implementation and caller example for the external audio interface are now open source under **Apache-2.0**: [external-audio-interface/](external-audio-interface/README.md).
 - New: other apps can hand a single audio file to LyricTimer via Open with / Share; it returns to the main screen and imports the audio. For developers, see the [external audio Intent interface](EXTERNAL_AUDIO_INTENT.en.md).
 - While dragging the progress bar, the pending seek time appears above the current progress text in a material-framed, rimmed tooltip with tabular digits, left-aligned with that text.
 - Tapping is disabled while paused, stopped or ended; seeks from the progress bar and the 3-second rewind no longer briefly pause playback.
@@ -30,6 +31,7 @@ Other Android apps can hand a **single audio file** to LyricTimer with a standar
 - Package: `com.lyrictimer.app`
 - Supported: `ACTION_VIEW` (audio `content://` URI) and `ACTION_SEND` (`audio/*`, single file)
 - Full contract, permission requirements and Kotlin examples: [EXTERNAL_AUDIO_INTENT.en.md](EXTERNAL_AUDIO_INTENT.en.md)
+- Receiver source and caller example (Apache-2.0): [external-audio-interface/](external-audio-interface/README.md)
 
 ## Quick start
 

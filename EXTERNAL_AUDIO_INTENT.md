@@ -12,6 +12,10 @@ LyricTimer 支持从其他 Android App 接收单个音频文件，自动切回�
 - 接收 Activity：`com.lyrictimer.app.MainActivity`（已导出）
 - 当前公开 APK 已包含此接口；请从仓库 README 的“最新版 APK”下载并覆盖安装旧版。
 
+## 开源实现
+
+接收端实现、Manifest 片段和调用方示例以 **Apache-2.0** 开放：[external-audio-interface/](external-audio-interface/README.md)。其中包含 LyricTimer 实际使用的 `MainActivity.kt` 接收代码；LyricTimer 其余应用源码仍为闭源。
+
 ## 支持的动作
 
 ### 1. `ACTION_VIEW`（在调用方 App 内放一个“用 LyricTimer 打轴”按钮，推荐）

@@ -9,6 +9,7 @@ LyricTimer 是一个在 Android 手机上给歌词打时间轴的离线小工具
 ## 最近更新
 
 - 版本升级至 **26.5**：在“更多”与工程管理、时间轴检查、按键映射、媒体库之间切换也使用方向滑入/滑出动画；版本号更新为 26.5（versionCode 14）。
+- 外部音频接口的接收端实现与调用示例已以 **Apache-2.0** 开源：[external-audio-interface/](external-audio-interface/README.md)。
 - 新增：其他 App 可通过“打开方式 / 分享”把单个音频交给 LyricTimer 打轴；收到后自动回到主界面并导入音频。开发者接入见 [外部音频 Intent 接口](EXTERNAL_AUDIO_INTENT.md)。
 - 拖动进度条时，在当前进度文本上方显示将要跳转的时间（材质边框、rim、等宽数字，文字与进度文本左对齐）。
 - 暂停、停止或播放结束时禁用打点；播放中进度条跳转和回退 3 秒不再短暂暂停。
@@ -30,6 +31,7 @@ LyricTimer 是一个在 Android 手机上给歌词打时间轴的离线小工具
 - 包名：`com.lyrictimer.app`
 - 支持：`ACTION_VIEW`（音频 `content://` URI）和 `ACTION_SEND`（`audio/*` 单文件）
 - 完整接口说明、权限要求和 Kotlin 示例：[EXTERNAL_AUDIO_INTENT.md](EXTERNAL_AUDIO_INTENT.md)
+- 接收端源码与调用示例（Apache-2.0）：[external-audio-interface/](external-audio-interface/README.md)
 
 ## 快速开始
 

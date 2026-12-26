@@ -12,6 +12,10 @@ This is a standard Android implicit Intent interface: **no LyricTimer SDK, AIDL,
 - Receiving activity: `com.lyrictimer.app.MainActivity` (exported)
 - The current public APK includes this interface; download the “latest APK” from the repository README and install it over older builds.
 
+## Open-source implementation
+
+The receiver-side implementation, Manifest snippet and caller example are available under **Apache-2.0**: [external-audio-interface/](external-audio-interface/README.md). It includes the actual `MainActivity.kt` receiver used by LyricTimer; the rest of the LyricTimer application source remains closed.
+
 ## Supported actions
 
 ### 1. `ACTION_VIEW` (recommended for a “Time with LyricTimer” button in the calling app)
