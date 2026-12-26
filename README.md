@@ -11,7 +11,16 @@ LyricTimer 是一个在 Android 手机上给歌词打时间轴的离线小工具
 - 打开 GitHub 的[Releases](https://github.com/ashllh/LyricTimer/releases)下载APK并安装。
 - 需要 Android 7.0 或更高版本。
 - 当前版本：**26.4**。
+- 当前 APK SHA-256：`C3810A5590878D4690CAD57B837259102802AD6F071DA365F09F2AF69B7FE3AA`
 - 如果覆盖安装后桌面图标没有更新，卸载后再装一次即可。
+
+## 开发者接入：用 LyricTimer 打轴
+
+其他 Android App 可以通过标准 Intent 把**单个音频文件**交给 LyricTimer 打轴：LyricTimer 会自动切回主界面并打开该音频，不需要 SDK 或额外依赖。用户在调用方 App 中主动选择“用 LyricTimer 打轴”或通过系统“打开方式/分享”即可触发；LyricTimer 不会自动检测其他播放器的歌词或播放状态。
+
+- 包名：`com.lyrictimer.app`
+- 支持：`ACTION_VIEW`（音频 `content://` URI）和 `ACTION_SEND`（`audio/*` 单文件）
+- 完整接口说明、权限要求和 Kotlin 示例：[EXTERNAL_AUDIO_INTENT.md](EXTERNAL_AUDIO_INTENT.md)
 
 ## 快速开始
 
