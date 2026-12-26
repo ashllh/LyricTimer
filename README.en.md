@@ -6,12 +6,20 @@ No ads, no account, no network connection.
 
 [中文](README.md)
 
+## Recent updates
+
+- New: other apps can hand a single audio file to LyricTimer via Open with / Share; it returns to the main screen and imports the audio. For developers, see the [external audio Intent interface](EXTERNAL_AUDIO_INTENT.en.md).
+- While dragging the progress bar, the pending seek time appears above the current progress text in a material-framed, rimmed tooltip with tabular digits, left-aligned with that text.
+- Tapping is disabled while paused, stopped or ended; seeks from the progress bar and the 3-second rewind no longer briefly pause playback.
+- Tapping a position in the lyrics editor no longer jumps the text back to the top; importing lyrics or detecting embedded/sidecar lyrics silently succeeds and only reports exceptions.
+- More, Projects, Timeline check, Key mapping and Media library now share the audio list's edge-to-edge bounds and material-framed top-bar buttons; page switches do not flash and returning from a subpage keeps the More scroll position.
+- The three bottom control rows were lifted by 20dp; the six top file-action buttons have tighter gaps and their shared frame aligns left/right with the bottom frames.
+
 ## Download and install
 
 - Go to [Releases](https://github.com/ashllh/LyricTimer/releases) to downlaod and install the latest APK.
 - Requires Android 7.0 or newer.
 - Current version: **26.4**.
-- Current APK SHA-256: `C3810A5590878D4690CAD57B837259102802AD6F071DA365F09F2AF69B7FE3AA`
 - If the launcher icon does not update after installing over an older version, uninstall it and install again.
 
 ## Developer integration: time lyrics with LyricTimer
