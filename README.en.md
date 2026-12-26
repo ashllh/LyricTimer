@@ -157,3 +157,20 @@ Open **More → Appearance → Material style** and choose **Solid**, **Standard
 - Projects do not autosave. Tap the home save button before switching audio, creating a project or closing the app.
 - In word mode the last unit's end time requires press-and-hold then release, which can be less convenient with one hand.
 - File picker, floating window and audio decoder behaviour can vary between phone manufacturers.
+
+
+## Acknowledgements
+
+LyricTimer uses the following open-source projects. Thanks to their authors and contributors:
+
+- [SaltUI](https://github.com/Moriafly/SaltUI) — UI components and theme foundation (Apache-2.0)
+- [Haze](https://github.com/chrisbanes/haze) — blurred glass and material background effects (Apache-2.0)
+- [Jetpack Compose / AndroidX](https://developer.android.com/jetpack/androidx) — UI, lifecycle and Android foundation components (Apache-2.0)
+- [AndroidX Media3 / ExoPlayer](https://github.com/androidx/media) — audio playback and pitch-preserving speed changes, including Sonic (Apache-2.0)
+- [mp3agic](https://github.com/mpatric/mp3agic) — MP3 ID3v2 tag and embedded-lyrics reading/writing (MIT)
+- [Kotlin](https://github.com/JetBrains/kotlin), [kotlinx.coroutines](https://github.com/Kotlin/kotlinx.coroutines) and [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) — language, coroutines and serialization (Apache-2.0)
+- [AndroidX DocumentFile](https://developer.android.com/jetpack/androidx/releases/documentfile) — SAF folder traversal (Apache-2.0)
+- [Lyrico](https://github.com/Replica0110/Lyrico) — design reference for lyrics document/format handling, the SAF media-library authorization flow and the external edit Intent entry point (Apache-2.0)
+- [JUnit 4](https://github.com/junit-team/junit4) — unit tests only (EPL-1.0)
+
+Full third-party licenses and notices: [NOTICE](NOTICE).

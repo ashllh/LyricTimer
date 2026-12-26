@@ -157,3 +157,20 @@ LyricTimer 是一个在 Android 手机上给歌词打时间轴的离线小工具
 - 工程不会自动保存，切换音频、新建工程或关闭应用前请先点主页保存按钮。
 - 逐字模式下最后一个单位的结束时间需要按住再松开，单手操作时可能不如点击方便。
 - 不同手机厂商的文件选择器、浮动窗口和音频解码器表现可能不同。
+
+
+## 致谢
+
+LyricTimer 使用了以下开源项目，感谢作者和贡献者们：
+
+- [SaltUI](https://github.com/Moriafly/SaltUI) — 界面组件与主题基础（Apache-2.0）
+- [Haze](https://github.com/chrisbanes/haze) — 模糊玻璃 / 材质背景效果（Apache-2.0）
+- [Jetpack Compose / AndroidX](https://developer.android.com/jetpack/androidx) — 界面、生命周期与 Android 基础组件（Apache-2.0）
+- [AndroidX Media3 / ExoPlayer](https://github.com/androidx/media) — 音频播放与变速不变调，包含 Sonic（Apache-2.0）
+- [mp3agic](https://github.com/mpatric/mp3agic) — MP3 ID3v2 标签和内嵌歌词读写（MIT）
+- [Kotlin](https://github.com/JetBrains/kotlin)、[kotlinx.coroutines](https://github.com/Kotlin/kotlinx.coroutines)、[kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) — 语言、异步与序列化（Apache-2.0）
+- [AndroidX DocumentFile](https://developer.android.com/jetpack/androidx/releases/documentfile) — SAF 文件夹遍历（Apache-2.0）
+- [Lyrico](https://github.com/Replica0110/Lyrico) — 歌词文档/格式处理、媒体库 SAF 授权流程与外部编辑 Intent 入口的设计参考（Apache-2.0）
+- [JUnit 4](https://github.com/junit-team/junit4) — 单元测试，仅测试使用（EPL-1.0）
+
+完整第三方许可与说明见 [NOTICE](NOTICE)。
