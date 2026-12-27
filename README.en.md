@@ -10,6 +10,7 @@ No ads, no account, no network connection.
 
 - Version **26.5**: transitions between More and Projects, Timeline check, Key mapping and Media library now use directional slide animations as well; versionCode is 14.
 - Fixed leaving Projects management via the top-bar/system back going to the main screen; it now returns to More. Tapping Open on a project still enters the main screen.
+- Applying edited lyrics now preserves the current focus instead of resetting to the first unit; returning to the audio list preserves its scroll position, search-field state and search text.
 - The receiver-side implementation and caller example for the external audio interface are now open source under **Apache-2.0**: [external-audio-interface/](external-audio-interface/README.md).
 - New: other apps can hand a single audio file to LyricTimer via Open with / Share; it returns to the main screen and imports the audio. For developers, see the [external audio Intent interface](EXTERNAL_AUDIO_INTENT.en.md).
 - While dragging the progress bar, the pending seek time appears above the current progress text in a material-framed, rimmed tooltip with tabular digits, left-aligned with that text.
