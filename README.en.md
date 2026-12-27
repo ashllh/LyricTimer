@@ -15,6 +15,7 @@ No ads, no account, no network connection.
 - Added **More → Tap history → Tap offset**: a millisecond offset for future tap-written timestamps (positive delays, negative advances, clamped at 0). It affects taps only; changing the setting does not modify existing timestamps.
 - Edit lyrics, global offset, tap offset, sort and other dialogs now match the More page style: 18dp rounded opaque solid cards with SaltUI Button actions like the More option chips, without glass effects.
 - Aligned every option label on the More page: SettingRow left padding is now 16dp, matching the Appearance/Lyrics labels and ItemSwitchers, fixing the 4dp right shift from Tap history downward.
+- Fixed the top-right three-button geometry: the Mode/Save/More shared frame has 11dp outer insets on both sides and equal 22dp gaps between the three icons; full-row workspace focus/playback highlights now use 6dp margins on both screen sides.
 - The receiver-side implementation and caller example for the external audio interface are now open source under **Apache-2.0**: [external-audio-interface/](external-audio-interface/README.md).
 - New: other apps can hand a single audio file to LyricTimer via Open with / Share; it returns to the main screen and imports the audio. For developers, see the [external audio Intent interface](EXTERNAL_AUDIO_INTENT.en.md).
 - While dragging the progress bar, the pending seek time appears above the current progress text in a material-framed, rimmed tooltip with tabular digits, left-aligned with that text.
